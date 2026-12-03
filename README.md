@@ -2,7 +2,7 @@
 
 <div align="center" style="display: flex; align-items: center; gap: 10px;">
   <img src="https://media.giphy.com/media/xdgisqRDFyO9G/giphy.gif?cid=ecf05e47uv3wy6zbmk5ly9x723upet2hsdeavzb48aqywltm&ep=v1_gifs_search&rid=giphy.gif&ct=g" width="56%" height="200"/>
-  <h3>🚀 Frontend Web & Mobile Developer | Passionate Problem Solver 💡</h3>
+  <h3> Fullstack Developer | Passionate Problem Solver </h3>
 </div>
 
 
